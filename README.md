@@ -66,8 +66,11 @@ The dataset covers approximately one year of historical data. Therefore, the for
 ## Dashboard preview
 ## Executive Overview
 ![Executive Overview] (IMAGE/page-1.png)
-![Sales Analysis] (IMAGE/page-2.png)
-![Product Performance] (IMAGE/page-3.png)
+##Product Performance
+![Product Performance] (IMAGE/page-2.png)
+##Sales Analysis
+![Sales Analysis] (IMAGE/page-3.png)
+
 
 
 
