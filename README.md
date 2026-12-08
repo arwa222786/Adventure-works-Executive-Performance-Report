@@ -36,7 +36,7 @@ Uses a Scatter Chart to explore the relationship between Order Quantity and Orde
 Highlights the main findings and business recommendations.
 
 ## Key Findings
-- Total Sales reached 173.7K.
+- Total Sales reached 6.8K.
 - Customer Reach included 48 unique customers.
 - Geographic Reach covered 14 cities.
 - Mountain Bikes recorded the highest category sales, while Kids Bikes recorded the lowest.
@@ -68,7 +68,7 @@ The dataset covers approximately one year of historical data. Therefore, the for
 ![page1](IMAGE/page-1.png)
 ![page2](IMAGE/page-2.png)
 ![page3](IMAGE/page-3.png )  
-![page4](IMAGE/page-4.png)
+
  
 
 
