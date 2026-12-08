@@ -62,5 +62,15 @@ The dataset covers approximately one year of historical data. Therefore, the for
 - Data Visualization
 - Business Insights and Recommendations
 
+
+## Dashboard preview
+## Executive Overview
+![Executive Overview] (IMAGE/page-1.png)
+![Sales Analysis] (IMAGE/page-2.png)
+![Product Performance] (IMAGE/page-3.png)
+
+
+
+
 ## Conclusion
 This project demonstrates how Power BI can transform sales data into interactive visual insights that support business performance monitoring and decision-making.
