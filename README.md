@@ -67,9 +67,37 @@ The dataset covers approximately one year of historical data. Therefore, the for
 
 ![page1] (IMAGE/page-1.png)
 
+
+
+
+
+
 ![page2] (IMAGE/page-2.png)
 
-![page3] (IMAGE/page-3.png)
+
+
+
+
+
+
+![page3] (IMAGE/page-3.png   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ![page4] (IMAGE/page-4.png)
  
 
